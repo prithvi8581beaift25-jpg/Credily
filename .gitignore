@@ -1,0 +1,12 @@
+# Private settings: each person makes their own from the .example files
+db.properties
+mail.properties
+
+# Personal data and exports
+data/
+backup/
+demo-account.txt
+
+# Build output
+*.class
+out/

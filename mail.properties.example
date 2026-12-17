@@ -1,0 +1,5 @@
+# Used only by the GUI version to email the login code.
+# Gmail: turn on 2-Step Verification, create an App password, and paste it below.
+# Leave both empty and the code is shown on screen instead.
+mail.user=
+mail.password=

@@ -1,0 +1,3 @@
+cd /d "%~dp0"
+java -cp "lib/*" src/credily/Main.java
+pause
